@@ -54,7 +54,7 @@ export default function Home() {
         <section id="about" className="mx-auto max-w-[1700px] px-6 md:px-10">
           <ScrollWords
             text={manifesto}
-            className="mt-14 md:mt-0 max-w-8xl text-4xl md:text-[clamp(1.5rem,5vw,4.5rem)] leading-[1.25] font-light tracking-[-0.02em] md:leading-[1.25]"
+            className="mt-32 md:mt-0 max-w-8xl text-4xl md:text-[clamp(1.5rem,5vw,4.5rem)] leading-[1.25] font-light tracking-[-0.02em] md:leading-[1.25]"
           />
         </section>
 
