@@ -8,6 +8,7 @@ export const site = {
   location: "Yangon, Myanmar",
   navLinks: [
     { label: "about", href: "/#about" },
+    { label: "experience", href: "/#experience" },
     { label: "skills", href: "/#services" },
     { label: "work", href: "/#work" },
     { label: "contact", href: "/#contact" },
@@ -17,13 +18,52 @@ export const site = {
 
 export const hero = {
   badge: "Software Engineer · 2+ years of experience",
-  headline: "A Software Engineer building backend systems and scalable services.",
-  intro:
-    "A Software Engineer focused on building efficient and scalable software. Every project is a chance to learn, and I work with JavaScript, Go and Python ecosystems, and system integration through Apache Kafka, RabbitMQ and Redis.",
+  headline: "Passionate Software Engineer with a strong focus on system automation and effiency.",
+  intro: ""
+    // "A Software Engineer focused on building efficient and scalable software. Every project is a chance to learn, and I work with JavaScript, Go and Python ecosystems, and system integration through Apache Kafka, RabbitMQ and Redis.",
 };
 
 export const manifesto =
-  "From requirements to release, follow the full Software Development Lifecycle. Plan the design, build and test each component, contribute to SIT, QA, Staging and Production environments.";
+  "A Software Engineer specialized in Software Development, System Automation and Distributed Systems, worked with JavaScript, Golang, Python ecosystem having 2+ years of building production-grade Operation Support (OSS) Platform Systems including Ticketing System, Operation Support Portal and Controller Systems in Telecom/ISP environment.";
+
+export const experience: {
+  company: string;
+  location: string;
+  role: string;
+  period: string;
+  highlights: string[];
+  tags: string[];
+}[] = [
+  {
+    company: "FRONTiiR",
+    location: "Yangon, Myanmar",
+    role: "Associate Software Engineer (R&D)",
+    period: "Nov 2025 – Present",
+    highlights: [
+      "Design, architect and built the Ticketing System, Operations Support Portal and CLI automation tools to support Telecom/ISP operations",
+      "Take responsibility for end-to-end module understanding, design, development, testing support, deployment support, and production issue follow-up.",
+      "Built data migration scripts handling data integrity across 1K+ records during legacy system transition with zero corruption.",
+      "Design and develop new features and enhancements on the Ticketing sub-systems such as automation workflow decision engine, call record services and external system integration.",
+      "Designed Transactional reliability by implementing idempotent operations, bounded retries, timeouts and explicit failure states. Handle duplicate requests, uncertain data outcomes and reconciliation so the data remain correct.",
+      "For Data Storage, messaging and event streaming, design MariaDB and MongoDB schemas, queries and use Redis as caching layer and distributed locking. Implement Event-Driven Pub/Sub workflows with reliable event publication and idempotent consumers by integrating RabbitMQ and Apache Kafka.",
+      "Designed and built comprehensive load testing suite with K6, establishing performance baselines and surfacing bottlenecks before they reached to production environments."
+    ],
+    tags: ["Golang", "Python", "Apache Kafka", "RabbitMQ", "Redis", "MariaDB", "MongoDB", "K6 load testing"],
+  },
+  // {
+  //   company: "Tech Code Solution",
+  //   location: "Yangon, Myanmar",
+  //   role: "Full Stack Developer",
+  //   period: "2024 – 2025",
+  //   highlights: [
+  //     "Delivered full-stack features in Next.js, React, Node.js and TypeScript across the whole SDLC: frontend, backend APIs and database design.",
+  //     "Turned Figma designs into responsive, production web pages.",
+  //     "Added internationalization (i18n) to existing websites for multi-language support.",
+  //     "Designed and tuned database schemas and queries for better performance.",
+  //   ],
+  //   tags: ["Next.js", "React", "Node.js", "TypeScript", "i18n", "Figma"],
+  // },
+];
 
 export const services: {
   title: string;
@@ -31,31 +71,42 @@ export const services: {
   variant: "light" | "dark";
 }[] = [
   {
-    title: "Frontend Development",
-    tags: ["JavaScript", "TypeScript", "React", "Tailwind CSS", "API Integration"],
+    title: "Languages",
+    tags: [ "Golang", "Python", "JavaScript", "TypeScript"],
     variant: "light",
   },
   {
     title: "Backend Engineering",
-    tags: ["Node.js", "Go", "Python", "Concurrency Patterns", "System Integration"],
+    tags: ["Concurrency Patterns", "Mutex", "Webhooks", "Background Jobs",
+"Server-Sent-Event(SSE)"],
     variant: "light",
   },
   {
-    title: "Asynchronous Communication & Event Streaming",
-    tags: ["Apache Kafka", "RabbitMQ", "Webhooks", "Background Jobs"],
+    title: "Databases",
+    tags: [ "MariaDB", "MongoDB", "Redis","Database Design", "Transaction", "Locking", "Distributed Databases"],
     variant: "light",
   },
   {
-    title: "Database Engineering",
-    tags: ["MySQL", "MongoDB", "Redis", "Schema Design", "ACID Transaction", "Replication"],
+    title: "Event Streaming and Messaging",
+    tags: ["RabbitMQ", "Apache Kafka"],
+    variant: "light",
+  },
+  {
+    title: "Architecture",
+    tags: ["Monolithic", "Microservices", "Distributed Systems", "Event-Driven", "Pub/Sub"],
+    variant: "light",
+  },
+  {
+    title: "Infrastructure",
+    tags: ["Docker", "Gitlab CI", "CI/CD Pipelines"],
     variant: "light",
   },
 ];
 
 export const industries = {
   description:
-    "Systems I have built at my work, including operation support portal, ticketing platform and battery management system.",
-  list: ["Operation Support Portal", "Telecom/ISP OSS Systems", "Ticketing System", "Battery Management System"],
+    "Systems I have built at my work, including operation support portal, ticketing platform and automation cli tools.",
+  list: ["Operation Support Portal", "Telecom/ISP OSS Systems", "Ticketing System", "Automation CLI Tools"],
 };
 
 export const stats = [

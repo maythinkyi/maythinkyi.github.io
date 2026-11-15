@@ -10,6 +10,7 @@ import { WorkCard } from "@/components/work-card";
 import { CursorBubble } from "@/components/cursor-bubble";
 import { SiteHeader } from "@/components/site-header";
 import {
+  experience,
   footer,
   hero,
   industries,
@@ -35,26 +36,64 @@ export default function Home() {
                 {hero.badge}
               </span>
             </Reveal>
-            <h1 className="text-[clamp(2.25rem,7vw,7.5rem)] leading-[1.1] font-extralight tracking-[-0.035em]">
+            <h1 className="text-6xl leading-[1.2] md:text-[clamp(2.25rem,7vw,7.5rem)] md:leading-[1.1] font-extralight tracking-[-0.035em]">
               <AnimatedText as="span" className="block" text={hero.headline} delay={150} stagger={40} />
             </h1>
           </div>
 
-          <AnimatedText
+          {/* <AnimatedText
             as="p"
             className="mt-5 sm:mt-0 ml-auto max-w-2xl text-2xl leading-snug font-light text-muted md:text-3xl"
             text={hero.intro}
             delay={900}
             stagger={28}
-          />
+          /> */}
         </section>
 
         {/* Manifesto, scroll-driven */}
-        <section id="about" className="mx-auto max-w-[1600px] px-6 md:px-10">
+        <section id="about" className="mx-auto max-w-[1700px] px-6 md:px-10">
           <ScrollWords
             text={manifesto}
-            className="max-w-6xl text-[clamp(2.25rem,5vw,5rem)] leading-[1.25] font-light tracking-[-0.02em] md:leading-[1.05]"
+            className="max-w-8xl text-4xl md:text-[clamp(1.5rem,5vw,4.5rem)] leading-[1.25] font-light tracking-[-0.02em] md:leading-[1.25]"
           />
+        </section>
+
+        {/* Work experience */}
+        <section id="experience" className="mx-auto max-w-[1600px] scroll-mt-24 px-6 pt-32 md:px-10">
+          <AnimatedText as="h2" className="mb-16 text-5xl font-light tracking-tight md:text-7xl" text="Work Experience" />
+
+          <ol className="border-b border-foreground/10">
+            {experience.map((job) => (
+              <li key={`${job.company}-${job.period}`} className="border-t border-foreground/10 py-12 md:py-16">
+                <Reveal className="grid gap-8 md:grid-cols-12 md:gap-10">
+                  <div className="md:col-span-4">
+                    <p className="text-lg text-muted">{job.period}</p>
+                    <h3 className="mt-3 text-3xl font-light tracking-tight md:text-4xl">{job.company}</h3>
+                    <p className="mt-2 text-lg text-muted">{job.location}</p>
+                  </div>
+
+                  <div className="md:col-span-8">
+                    <p className="text-2xl font-light md:text-3xl">{job.role}</p>
+                    <ul className="mt-6 flex flex-col gap-4 text-lg leading-relaxed text-muted md:text-xl">
+                      {job.highlights.map((item) => (
+                        <li key={item} className="flex gap-4">
+                          <span aria-hidden="true" className="mt-3 h-1.5 w-1.5 shrink-0 rounded-full bg-foreground/40" />
+                          <span>{item}</span>
+                        </li>
+                      ))}
+                    </ul>
+                    <ul className="mt-8 flex flex-wrap gap-2">
+                      {job.tags.map((tag) => (
+                        <li key={tag} className="rounded-full bg-surface px-4 py-1.5 text-base">
+                          {tag}
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                </Reveal>
+              </li>
+            ))}
+          </ol>
         </section>
 
         {/* Services */}
