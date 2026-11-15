@@ -36,18 +36,18 @@ export default function Home() {
                 {hero.badge}
               </span>
             </Reveal>
-            <h1 className="text-6xl leading-[1.2] md:text-[clamp(2.25rem,7vw,7.5rem)] md:leading-[1.1] font-extralight tracking-[-0.035em]">
+            <h1 className="text-6xl md:text-[clamp(2.25rem,7vw,7.5rem)] leading-[1.1] font-extralight tracking-[-0.035em]">
               <AnimatedText as="span" className="block" text={hero.headline} delay={150} stagger={40} />
             </h1>
           </div>
 
-          {/* <AnimatedText
+          <AnimatedText
             as="p"
             className="mt-5 sm:mt-0 ml-auto max-w-2xl text-2xl leading-snug font-light text-muted md:text-3xl"
             text={hero.intro}
             delay={900}
             stagger={28}
-          /> */}
+          />
         </section>
 
         {/* Manifesto, scroll-driven */}
