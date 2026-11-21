@@ -24,7 +24,7 @@ export const hero = {
 };
 
 export const manifesto =
-  "A Software Engineer specialized in Software Development, System Automation and Distributed Systems, worked with JavaScript, Golang, Python ecosystem having 2+ years of building production-grade Operation Support (OSS) Platform Systems including Ticketing System, Operation Support Portal and Controller Systems in Telecom/ISP environment.";
+  "A Software Engineer specialized in Software Development, System Automation and Distributed Systems, worked with JavaScript, Golang, Python ecosystem having 2+ years of building Operation Support (OSS) Platform Systems including Ticketing System, Operation Support Portal and Automation Tools in Telecom/ISP environment.";
 
 export const experience: {
   company: string;
@@ -40,7 +40,7 @@ export const experience: {
     role: "Associate Software Engineer (R&D)",
     period: "Nov 2025 – Present",
     highlights: [
-      "Design, architect and built the Ticketing System, Operations Support Portal and CLI automation tools to support Telecom/ISP operations",
+      "Design, architect and built the Ticketing System, Operations Support Portal and CLI automation tools to support Telecom/ISP operations.",
       "Take responsibility for end-to-end module understanding, design, development, testing support, deployment support, and production issue follow-up.",
       "Built data migration scripts handling data integrity across 1K+ records during legacy system transition with zero corruption.",
       "Design and develop new features and enhancements on the Ticketing sub-systems such as automation workflow decision engine, call record services and external system integration.",
