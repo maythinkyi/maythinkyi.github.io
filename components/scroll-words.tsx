@@ -44,7 +44,7 @@ export function ScrollWords({ text, className }: { text: string; className?: str
 
   return (
     <div ref={wrapperRef} className="relative h-[220vh]">
-      <div className="sticky top-0 flex h-screen items-center">
+      <div className="sticky top-0 flex min-h-svh items-center py-28 md:h-screen md:py-0">
         <p className={className}>
           {words.map((word, i) => {
             const amount = Math.min(1, Math.max(0, lit - i));
