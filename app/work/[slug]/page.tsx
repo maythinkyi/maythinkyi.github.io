@@ -75,6 +75,30 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
           </Reveal>
         </section>
 
+        {/* Responsibilities and impact */}
+        {[
+          { heading: "Key Responsibilities", items: project.responsibilities },
+          { heading: "Business Impact", items: project.impact },
+        ].map(
+          ({ heading, items }) =>
+            items &&
+            items.length > 0 && (
+              <section key={heading} className="mx-auto max-w-[1600px] px-6 pt-24 md:px-10">
+                <Reveal className="grid gap-8 border-t border-foreground/10 pt-12 md:grid-cols-12 md:gap-10">
+                  <h2 className="text-3xl font-light tracking-tight md:col-span-4 md:text-4xl">{heading}</h2>
+                  <ul className="flex flex-col gap-4 text-lg leading-relaxed text-muted md:col-span-8 md:text-xl">
+                    {items.map((item) => (
+                      <li key={item} className="flex gap-4">
+                        <span aria-hidden="true" className="mt-3 h-1.5 w-1.5 shrink-0 rounded-full bg-foreground/40" />
+                        <span>{item}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </Reveal>
+              </section>
+            ),
+        )}
+
         {/* Statement, scroll-driven */}
         <section className="mx-auto max-w-[1600px] px-6 py-32 md:px-10">
           <ScrollWords
